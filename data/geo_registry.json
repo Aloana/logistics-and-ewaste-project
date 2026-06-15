@@ -1,0 +1,12 @@
+{
+    "São Paulo - SP": {"lat": -23.5505, "lon": -46.6333},
+    "Rio de Janeiro - RJ": {"lat": -22.9068, "lon": -43.1729},
+    "Belo Horizonte - MG": {"lat": -19.9173, "lon": -43.9345},
+    "Recife - PE": {"lat": -8.0543, "lon": -34.8813},
+    "Manaus - AM": {"lat": -3.1190, "lon": -60.0217},
+    "Porto Alegre - RS": {"lat": -30.0346, "lon": -51.2177},
+    "Salvador - BA": {"lat": -12.9714, "lon": -38.5014},
+    "Curitiba - PR": {"lat": -25.4290, "lon": -49.2671},
+    "Brasília - DF": {"lat": -15.7938, "lon": -47.8828},
+    "Fortaleza - CE": {"lat": -3.7172, "lon": -38.5434}
+}
